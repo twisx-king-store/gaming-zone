@@ -1,99 +1,73 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>TWISX KING | Gaming Store</title>
-  <meta name="description" content="TWISX KING - Premium Gaming Services">
-  <style>
-    *{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
-    html{scroll-behavior:smooth}
-    body{background:#08080d;color:#fff;min-height:100vh}
-    a{text-decoration:none;color:inherit}
-    header{position:sticky;top:0;z-index:1000;background:rgba(8,8,13,.95);backdrop-filter:blur(12px);border-bottom:1px solid #252530}
-    .nav{height:64px;max-width:1100px;margin:auto;padding:0 18px;display:flex;align-items:center;justify-content:space-between}
-    .logo{font-size:20px;font-weight:900;letter-spacing:1px}.logo span{color:#8b5cf6}
-    .contact{background:#8b5cf6;padding:10px 15px;border-radius:10px;font-size:12px;font-weight:bold}
-    .hero{text-align:center;padding:70px 18px 50px;background:radial-gradient(circle at 50% 0%,rgba(139,92,246,.28),transparent 50%)}
-    .badge{display:inline-block;padding:8px 14px;border-radius:30px;background:rgba(139,92,246,.12);border:1px solid #49366f;color:#c0a7ff;font-size:11px;font-weight:bold;margin-bottom:20px}
-    .hero h1{font-size:clamp(45px,13vw,80px);line-height:.95;font-weight:900;letter-spacing:-3px}.hero h1 span{color:#8b5cf6}
-    .hero p{max-width:580px;margin:20px auto 25px;color:#9999a7;font-size:14px;line-height:1.7}
-    .buttons{display:flex;justify-content:center;gap:10px;flex-wrap:wrap}
-    .btn{display:inline-block;padding:14px 20px;border-radius:12px;font-size:13px;font-weight:bold}
-    .primary{background:#8b5cf6;box-shadow:0 8px 25px rgba(139,92,246,.25)}.secondary{background:#111119;border:1px solid #2b2b36}
-    .container{width:min(1100px,92%);margin:auto}
-    .title{text-align:center;margin:25px 0 32px}.title h2{font-size:27px;margin-bottom:8px}.title p{color:#777783;font-size:12px}
-    .service{margin-bottom:35px}.service-title{display:flex;align-items:center;gap:10px;margin-bottom:15px}
-    .icon{width:40px;height:40px;display:grid;place-items:center;border-radius:12px;background:#15121e;border:1px solid #30254a;font-size:18px}
-    .service-title h2{font-size:20px}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:13px}
-    .card{background:linear-gradient(145deg,#12121a,#0c0c12);border:1px solid #252530;border-radius:17px;padding:20px 17px;transition:.2s}
-    .card:hover{transform:translateY(-4px);border-color:#7650d6}.card h3{font-size:17px;margin-bottom:7px}
-    .duration{color:#777783;font-size:11px;margin-bottom:15px}.price{color:#a981ff;font-size:27px;font-weight:900}
-    .order{display:block;text-align:center;margin-top:16px;padding:11px;border-radius:10px;background:#18151f;border:1px solid #33294b;font-size:11px;font-weight:bold}
-    .order:hover{background:#8b5cf6}
-    .features{display:grid;grid-template-columns:repeat(3,1fr);gap:13px;margin:50px 0}
-    .feature{text-align:center;padding:20px 15px;border-radius:15px;background:#101016;border:1px solid #22222d}
-    .feature-icon{font-size:27px;margin-bottom:10px}.feature h3{font-size:14px;margin-bottom:6px}.feature p{color:#777783;font-size:11px;line-height:1.5}
-    .cta{text-align:center;margin:50px 0;padding:38px 20px;border-radius:20px;background:radial-gradient(circle,rgba(139,92,246,.22),transparent 65%),#101016;border:1px solid #29233b}
-    .cta h2{font-size:25px;margin-bottom:10px}.cta p{color:#898995;font-size:13px;margin-bottom:20px}
-    footer{border-top:1px solid #20202a;padding:25px 15px 100px;text-align:center;color:#666672;font-size:11px}footer strong{color:#9b75f7}
-    .whatsapp{position:fixed;right:17px;bottom:18px;z-index:2000;width:58px;height:58px;display:grid;place-items:center;border-radius:50%;background:#25D366;font-size:26px;box-shadow:0 8px 28px rgba(0,0,0,.5)}
-    @media (max-width:700px){
-      .hero{padding:58px 15px 38px}.hero h1{font-size:48px}.hero p{font-size:13px}
-      .buttons{flex-direction:column;max-width:320px;margin:auto}.btn{width:100%}
-      .cards{grid-template-columns:1fr}.features{grid-template-columns:1fr}
-      .feature{display:flex;align-items:center;gap:14px;text-align:left}.feature-icon{margin:0}
-    }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GREEN CHEATS | Premium Gaming Store</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0;font-family:Arial,sans-serif}
+body{background:#050705;color:#fff}
+header{position:sticky;top:0;z-index:5;background:#080b08eF;border-bottom:1px solid #193b16}
+nav{max-width:1100px;margin:auto;padding:14px 18px;display:flex;align-items:center;justify-content:space-between}
+.logo{display:flex;align-items:center;gap:10px;font-weight:900;letter-spacing:1px}
+.logo img{width:42px;height:42px;border-radius:50%;object-fit:cover}
+.logo span{color:#63ff20}
+.btn{display:inline-block;background:#45e617;color:#031000;padding:12px 18px;border-radius:10px;font-weight:900;text-decoration:none}
+.hero{text-align:center;padding:55px 18px 45px;background:radial-gradient(circle at 50% 0,#173b12,transparent 55%)}
+.hero img{width:min(260px,70vw);border-radius:50%;box-shadow:0 0 45px #43e91d55}
+.hero h1{font-size:clamp(42px,12vw,76px);margin-top:22px;letter-spacing:-2px}
+.hero h1 span{color:#5cff22}
+.hero p{color:#9ca39a;max-width:580px;margin:15px auto 24px;line-height:1.6}
+.container{max-width:1050px;width:92%;margin:auto}
+.title{text-align:center;margin:30px 0}.title h2{font-size:30px}.title p{color:#777;margin-top:7px}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.card{background:#0d110d;border:1px solid #203d1b;border-radius:17px;padding:20px}
+.card h3{font-size:18px}.small{color:#7e877b;font-size:12px;margin:8px 0 16px}.price{font-size:30px;font-weight:900;color:#5cff22}
+.order{display:block;text-align:center;margin-top:16px;padding:11px;border-radius:10px;background:#152212;color:#fff;text-decoration:none;border:1px solid #2f5e26}
+.features{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:40px 0}
+.feature{text-align:center;background:#0c100c;border:1px solid #1d341a;padding:22px;border-radius:15px}
+.feature b{display:block;margin:8px 0}.feature p{color:#7f877d;font-size:12px}
+.cta{text-align:center;margin:45px 0;padding:35px 20px;border:1px solid #23461c;border-radius:20px;background:radial-gradient(circle,#173a12,#0a0d0a)}
+.cta p{color:#8d958a;margin:10px 0 20px}
+footer{text-align:center;border-top:1px solid #172317;padding:25px;color:#626b60;font-size:11px}
+.wa{position:fixed;right:18px;bottom:18px;width:56px;height:56px;border-radius:50%;display:grid;place-items:center;background:#25d366;color:white;font-size:25px;text-decoration:none}
+@media(max-width:700px){.cards,.features{grid-template-columns:1fr}.hero{padding-top:35px}.logo img{width:36px;height:36px}}
+</style>
 </head>
 <body>
-<header><div class="nav"><div class="logo">TWISX <span>KING</span></div><a class="contact" href="https://wa.me/212774813832" target="_blank">CONTACT</a></div></header>
+<header><nav>
+<div class="logo"><img src="logo.png" alt="Green Cheats logo"><span>GREEN CHEATS</span></div>
+<a class="btn" href="https://wa.me/212774813832" target="_blank">CONTACT</a>
+</nav></header>
 
 <section class="hero">
-  <div class="badge">⚡ PREMIUM GAMING SERVICES</div>
-  <h1>TWISX <span>KING</span></h1>
-  <p>Upgrade your gaming experience with fast, professional and reliable services.</p>
-  <div class="buttons">
-    <a href="#services" class="btn primary">🎮 VIEW SERVICES</a>
-    <a href="https://wa.me/212774813832" target="_blank" class="btn secondary">💬 WHATSAPP</a>
-  </div>
+<img src="logo.png" alt="GREEN CHEATS">
+<h1>GREEN <span>CHEATS</span></h1>
+<p>Premium gaming services with a fast and professional ordering experience.</p>
+<a class="btn" href="#services">🎮 VIEW SERVICES</a>
 </section>
 
 <main class="container" id="services">
-  <div class="title"><h2>Our Services</h2><p>Choose the service that fits your needs</p></div>
+<div class="title"><h2>Our Services</h2><p>Choose the service that fits your needs</p></div>
 
-  <section class="service">
-    <div class="service-title"><div class="icon">💧</div><h2>DRIP CLIENT</h2></div>
-    <div class="cards">
-      <div class="card"><h3>DAY 1</h3><div class="duration">24 Hours Access</div><div class="price">$2</div><a class="order" href="https://wa.me/212774813832?text=Hello%20I%20want%20DRIP%20CLIENT%20DAY%201" target="_blank">ORDER NOW</a></div>
-      <div class="card"><h3>DAYS 7</h3><div class="duration">7 Days Access</div><div class="price">$5</div><a class="order" href="https://wa.me/212774813832?text=Hello%20I%20want%20DRIP%20CLIENT%207%20DAYS" target="_blank">ORDER NOW</a></div>
-      <div class="card"><h3>DAYS 30</h3><div class="duration">30 Days Access</div><div class="price">$18</div><a class="order" href="https://wa.me/212774813832?text=Hello%20I%20want%20DRIP%20CLIENT%2030%20DAYS" target="_blank">ORDER NOW</a></div>
-    </div>
-  </section>
+<div class="cards">
+<div class="card"><h3>DRIP CLIENT — DAY 1</h3><div class="small">24 Hours Access</div><div class="price">$2</div><a class="order" href="https://wa.me/212774813832?text=Hello%20I%20want%20DRIP%20CLIENT%20DAY%201" target="_blank">ORDER NOW</a></div>
+<div class="card"><h3>DRIP CLIENT — 7 DAYS</h3><div class="small">7 Days Access</div><div class="price">$5</div><a class="order" href="https://wa.me/212774813832?text=Hello%20I%20want%20DRIP%20CLIENT%207%20DAYS" target="_blank">ORDER NOW</a></div>
+<div class="card"><h3>DRIP CLIENT — 30 DAYS</h3><div class="small">30 Days Access</div><div class="price">$18</div><a class="order" href="https://wa.me/212774813832?text=Hello%20I%20want%20DRIP%20CLIENT%2030%20DAYS" target="_blank">ORDER NOW</a></div>
+<div class="card"><h3>FLUORITE — DAY 1</h3><div class="small">24 Hours Access</div><div class="price">$5</div><a class="order" href="https://wa.me/212774813832?text=Hello%20I%20want%20FLUORITE%20DAY%201" target="_blank">ORDER NOW</a></div>
+<div class="card"><h3>FLUORITE — 7 DAYS</h3><div class="small">7 Days Access</div><div class="price">$15</div><a class="order" href="https://wa.me/212774813832?text=Hello%20I%20want%20FLUORITE%207%20DAYS" target="_blank">ORDER NOW</a></div>
+<div class="card"><h3>FLUORITE — 30 DAYS</h3><div class="small">30 Days Access</div><div class="price">$25</div><a class="order" href="https://wa.me/212774813832?text=Hello%20I%20want%20FLUORITE%2030%20DAYS" target="_blank">ORDER NOW</a></div>
+</div>
 
-  <section class="service">
-    <div class="service-title"><div class="icon">💎</div><h2>FLUORITE</h2></div>
-    <div class="cards">
-      <div class="card"><h3>DAY 1</h3><div class="duration">24 Hours Access</div><div class="price">$5</div><a class="order" href="https://wa.me/212774813832?text=Hello%20I%20want%20FLUORITE%20DAY%201" target="_blank">ORDER NOW</a></div>
-      <div class="card"><h3>DAYS 7</h3><div class="duration">7 Days Access</div><div class="price">$15</div><a class="order" href="https://wa.me/212774813832?text=Hello%20I%20want%20FLUORITE%207%20DAYS" target="_blank">ORDER NOW</a></div>
-      <div class="card"><h3>DAYS 30</h3><div class="duration">30 Days Access</div><div class="price">$25</div><a class="order" href="https://wa.me/212774813832?text=Hello%20I%20want%20FLUORITE%2030%20DAYS" target="_blank">ORDER NOW</a></div>
-    </div>
-  </section>
+<div class="features">
+<div class="feature"><div>⚡</div><b>FAST SERVICE</b><p>Quick response and simple ordering.</p></div>
+<div class="feature"><div>🔒</div><b>PROFESSIONAL</b><p>Clean and easy shopping experience.</p></div>
+<div class="feature"><div>🎮</div><b>GAMING STORE</b><p>Focused on gaming services.</p></div>
+</div>
 
-  <section class="features">
-    <div class="feature"><div class="feature-icon">⚡</div><div><h3>FAST SERVICE</h3><p>Quick response and fast order processing.</p></div></div>
-    <div class="feature"><div class="feature-icon">🔒</div><div><h3>SECURE</h3><p>Professional and simple ordering process.</p></div></div>
-    <div class="feature"><div class="feature-icon">🎮</div><div><h3>GAMING FOCUSED</h3><p>Services designed for gaming users.</p></div></div>
-  </section>
-
-  <section class="cta">
-    <h2>Ready to Level Up?</h2>
-    <p>Contact us and choose your preferred service.</p>
-    <a href="https://wa.me/212774813832" target="_blank" class="btn primary">💬 CONTACT US</a>
-  </section>
+<section class="cta"><h2>Ready to Level Up?</h2><p>Contact Green Cheats to place your order.</p><a class="btn" href="https://wa.me/212774813832" target="_blank">💬 WHATSAPP</a></section>
 </main>
-
-<footer>© 2026 <strong>TWISX KING</strong> — All Rights Reserved.</footer>
-<a class="whatsapp" href="https://wa.me/212774813832" target="_blank" aria-label="WhatsApp">☎</a>
+<footer>© 2026 GREEN CHEATS — Premium Gaming Store</footer>
+<a class="wa" href="https://wa.me/212774813832" target="_blank">☎</a>
 </body>
 </html>
